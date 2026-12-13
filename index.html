@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wanderlane Travels | Tours, Hotels & Holiday Packages</title>
+  <meta name="description" content="Wanderlane Travels plans custom holidays, group tours and honeymoon packages across Asia and Europe.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="#home" class="logo">Wanderlane</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#destinations">Destinations</a>
+      <a href="#packages">Packages</a>
+      <a href="#why-us">Why us</a>
+      <a href="#contact" class="btn btn-small">Get a quote</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <img class="hero-img"
+           src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1800&q=80"
+           alt="Traveller on a boat looking at a mountain lake">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>Your next trip, planned by people who’ve been there.</h1>
+        <p>Flights, hotels and guided days in 40+ countries, all in one booking.</p>
+        <a href="#packages" class="btn">See holiday packages</a>
+      </div>
+    </section>
+
+    <!-- Quick enquiry strip -->
+    <section class="strip">
+      <form class="strip-form" action="#contact">
+        <label>Where to
+          <select>
+            <option>Bali, Indonesia</option>
+            <option>Maldives</option>
+            <option>Paris, France</option>
+            <option>Dubai, UAE</option>
+            <option>Kyoto, Japan</option>
+          </select>
+        </label>
+        <label>Travel month
+          <input type="month">
+        </label>
+        <label>Travellers
+          <input type="number" min="1" value="2">
+        </label>
+        <button type="submit" class="btn">Check prices</button>
+      </form>
+    </section>
+
+    <!-- Destinations -->
+    <section class="section" id="destinations">
+      <div class="section-head">
+        <h2>Popular destinations</h2>
+        <p>Places our travellers book again and again.</p>
+      </div>
+
+      <div class="dest-grid">
+        <a href="#contact" class="dest dest-big">
+          <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=1200&q=80" alt="Overwater villas in the Maldives">
+          <span class="dest-label"><strong>Maldives</strong> Overwater villas from $1,150</span>
+        </a>
+        <a href="#contact" class="dest">
+          <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Rice terraces and temple in Bali">
+          <span class="dest-label"><strong>Bali</strong> from $690</span>
+        </a>
+        <a href="#contact" class="dest">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="Eiffel Tower in Paris">
+          <span class="dest-label"><strong>Paris</strong> from $980</span>
+        </a>
+        <a href="#contact" class="dest">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80" alt="Pagoda and mountain in Japan">
+          <span class="dest-label"><strong>Japan</strong> from $1,240</span>
+        </a>
+        <a href="#contact" class="dest">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80" alt="Dubai skyline at dusk">
+          <span class="dest-label"><strong>Dubai</strong> from $760</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Packages -->
+    <section class="section section-tint" id="packages">
+      <div class="section-head">
+        <h2>Holiday packages</h2>
+        <p>Every price includes flights, hotel and airport transfers.</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=900&q=80" alt="White buildings in Santorini overlooking the sea">
+          <div class="card-body">
+            <h3>Santorini Honeymoon</h3>
+            <p class="meta">6 nights · Greece</p>
+            <p>Cliff-top suite, sunset sailing and a private dinner in Oia.</p>
+            <div class="card-foot">
+              <span class="price">$1,490 <small>per person</small></span>
+              <a href="#contact" class="btn btn-small">Enquire</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80" alt="Snow mountains in the Alps">
+          <div class="card-body">
+            <h3>Swiss Alps Escape</h3>
+            <p class="meta">7 nights · Switzerland</p>
+            <p>Scenic train passes, lakeside hotels and two guided hiking days.</p>
+            <div class="card-foot">
+              <span class="price">$1,980 <small>per person</small></span>
+              <a href="#contact" class="btn btn-small">Enquire</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Tropical beach with turquoise water">
+          <div class="card-body">
+            <h3>Island Beach Break</h3>
+            <p class="meta">5 nights · Thailand</p>
+            <p>Beachfront resort, island hopping by speedboat and a free spa day.</p>
+            <div class="card-foot">
+              <span class="price">$840 <small>per person</small></span>
+              <a href="#contact" class="btn btn-small">Enquire</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Why us -->
+    <section class="section" id="why-us">
+      <div class="why">
+        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1000&q=80" alt="Friends on a road trip through the mountains">
+        <div>
+          <h2>Why book with Wanderlane</h2>
+          <ul class="why-list">
+            <li><strong>One price, no surprises.</strong> We show the full cost before you pay.</li>
+            <li><strong>Real people on call.</strong> Reach a planner by phone any hour of your trip.</li>
+            <li><strong>Flexible dates.</strong> Change your travel date free up to 14 days before departure.</li>
+            <li><strong>Local guides.</strong> Every tour is led by someone who lives there.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-dark" id="contact">
+      <div class="contact">
+        <div>
+          <h2>Tell us where you want to go</h2>
+          <p>We reply with a custom itinerary and price within one working day.</p>
+          <p class="contact-info">
+            hello@wanderlane.example<br>
+            +94 11 234 5678<br>
+            Mon–Sat, 9am–6pm
+          </p>
+        </div>
+        <form class="contact-form" action="#">
+          <label>Full name
+            <input type="text" placeholder="Your name" required>
+          </label>
+          <label>Email
+            <input type="email" placeholder="you@email.com" required>
+          </label>
+          <label>Your plans
+            <textarea rows="4" placeholder="Destination, dates, number of travellers"></textarea>
+          </label>
+          <button type="submit" class="btn">Send enquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="logo">Wanderlane</span>
+    <span>© 2026 Wanderlane Travels. All rights reserved.</span>
+  </footer>
+
+</body>
+</html>
